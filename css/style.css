@@ -102,13 +102,62 @@ h1, h2, h3 { line-height: 1.1; }
 .profile-section { border-top: 1px solid var(--line); }
 .profile-card { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.8fr); align-items: center; gap: clamp(1.5rem, 5vw, 5rem); border: 2px solid var(--ink); border-radius: 1rem; padding: clamp(1.5rem, 6vw, 5.5rem); margin-top: 2rem; }
 .portrait { max-width: 22rem; }
-.portrait-frame { overflow: hidden; aspect-ratio: 1; border: 2px solid var(--ink); border-radius: 50%; }
-.portrait img { display: block; width: 100%; height: 100%; object-fit: cover; }
-@media (hover: hover) and (prefers-reduced-motion: no-preference) {
-  .portrait img { transition: transform .44s cubic-bezier(.2,.7,.25,1.15); }
-  .portrait-frame:hover img {
-    transform: translate(var(--face-x, 0), var(--face-y, 0)) rotate(var(--face-angle, 0deg)) scale(1.32);
+.portrait-frame {
+  position: relative;
+  display: block;
+  width: 100%;
+  padding: 0;
+  overflow: hidden;
+  aspect-ratio: 1;
+  border: 2px solid var(--ink);
+  border-radius: 50%;
+  background: var(--paper);
+  cursor: pointer;
+}
+.portrait-frame img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; pointer-events: none; }
+.portrait-gust { opacity: var(--gust-visible, 0); transform: rotate(4deg) scale(1.26); animation: var(--gust-animation, none); }
+.portrait-frame[aria-pressed="true"], .portrait-frame:focus-visible {
+  --gust-visible: 1;
+  --gust-animation: portrait-gust .9s cubic-bezier(.19,.75,.3,1) both;
+  --wind-animation: portrait-wind .65s ease-out 2 both;
+}
+@media (hover: hover) {
+  .portrait-frame:hover {
+    --gust-visible: 1;
+    --gust-animation: portrait-gust .9s cubic-bezier(.19,.75,.3,1) both;
+    --wind-animation: portrait-wind .65s ease-out 2 both;
   }
+}
+@keyframes portrait-gust {
+  0% { transform: translateX(-8%) rotate(-8deg) scale(.94); }
+  34% { transform: translateX(2%) rotate(10deg) scale(1.43); }
+  62% { transform: translateX(-1%) rotate(-3deg) scale(1.18); }
+  100% { transform: rotate(4deg) scale(1.26); }
+}
+@keyframes portrait-wind {
+  0% { opacity: 0; transform: translateX(-60%); }
+  25% { opacity: .85; }
+  100% { opacity: 0; transform: translateX(140%); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .portrait-gust { transition: opacity .16s ease; }
+  .portrait-frame::after {
+    content: "";
+    position: absolute;
+    top: 28%;
+    left: 0;
+    width: 39%;
+    height: .22rem;
+    border-radius: 1rem;
+    background: #84c3e5;
+    box-shadow: -1rem 2.35rem 0 #84c3e5, .9rem 5.8rem 0 #84c3e5;
+    opacity: 0;
+    animation: var(--wind-animation, none);
+    pointer-events: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .portrait-gust { animation: none; }
 }
 .portrait figcaption { margin-top: .55rem; text-align: center; font-size: .85rem; font-weight: 700; }
 .portrait figcaption span + span { margin-left: .55rem; }

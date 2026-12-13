@@ -1,5 +1,6 @@
 const translations = {
   ja: {
+    portraitGust: "ポートレートの風エフェクト",
     solutionsArchitecture: "ソリューション設計",
     edgeNextTitle: "EdgeNext APAC · エッジクラウドのコンサルティング",
     edgeNextMeta: "コンサルタント · フルタイム · 2023年3月〜現在 · 台湾からリモート勤務",
@@ -171,20 +172,9 @@ const showcase = document.querySelector(".showcase");
 if (showcase) setupShowcase(showcase);
 
 for (const portrait of document.querySelectorAll(".portrait-frame")) {
-  portrait.addEventListener("pointermove", (event) => {
-    if (event.pointerType !== "mouse") return;
-    const bounds = portrait.getBoundingClientRect();
-    const horizontal = (event.clientX - bounds.left) / bounds.width - .5;
-    const vertical = (event.clientY - bounds.top) / bounds.height - .5;
-    portrait.style.setProperty("--face-x", (horizontal * 34) + "px");
-    portrait.style.setProperty("--face-y", (vertical * 24) + "px");
-    portrait.style.setProperty("--face-angle", (horizontal * 15) + "deg");
-  });
-
-  portrait.addEventListener("pointerleave", () => {
-    for (const property of ["--face-x", "--face-y", "--face-angle"]) {
-      portrait.style.removeProperty(property);
-    }
+  portrait.addEventListener("click", () => {
+    const active = portrait.getAttribute("aria-pressed") === "true";
+    portrait.setAttribute("aria-pressed", String(!active));
   });
 }
 

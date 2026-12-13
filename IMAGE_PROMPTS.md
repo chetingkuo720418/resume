@@ -81,3 +81,13 @@ Website asset: `src/edgenext-cover.jpg`
 ```text
 Square 1:1 original website portfolio illustration in a cohesive contemporary Japanese editorial style. Draw a friendly tiny network architect with dark rectangular glasses arranging thick black cables between two compact cobalt edge-network machines and three bright simple cloud symbols. Include a small grass-green and yellow route diagram on the workbench, with no words. Warm white background, thick black outlines, bright flat limited colors, simple readable shapes, generous white corners. No realistic lighting, gradients, text, letters, numbers, logos, border, or watermark.
 ```
+
+## Profile portrait wind reaction
+
+Website asset: `src/profile-gust.png`
+
+Image reference: `src/profile-illustration.png`
+
+```text
+Edit the provided square illustrated avatar into the wind-blown reaction frame of the same character. Keep identical thick charcoal linework, flat colors, warm skin tone, dark navy crew-neck shirt, East Asian adult man, black rectangular frames, and pure white background. Draw a comical strong gust of wind from LEFT to RIGHT: short black hair visibly swept almost horizontally toward the right in four long chunky spikes, eyeglasses tilted slightly, eyes squeezed into tight funny squints, cheek puffed and slightly stretched toward the right, small puckered wow mouth. Add several sweeping light-blue wind streaks at left and right sides, without covering the eyes. Close-up wide-angle portrait: cheeks, specs, and nose slightly larger, face centered in the middle, retain enough white near corners for cropping to a circle. No border, no text, no logos, no watermark. Match the supplied character so a two-frame swap reads as animation.
+```

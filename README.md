@@ -1,9 +1,14 @@
-![Screenshot]()
-# bash-CV
-bash-CV is an simple, open source, Personal Website HTML Template with a command line interface. Perfect for programmers, geeks, and whoever finds the Command Line cool. It is based on HTML, CSS and vanilla JavaScript and thus compatible with GitHub Pages.
+# Che-Ting Kuo — Engineering Portfolio
 
-## Usage
-Simply fork or download the project and start customizing the index.html and main.js files to show the text you desire. You can then use Github Pages or any other hosting service to publish it.
+A static portfolio in English and Japanese. Open `index.html` directly in a browser to preview it. The site needs no build step.
 
-## Live demo:
-You can see the website in action [here.](https://chetingkuo0418.github.io/resume/) Hint: Enter rickroll as a command ;)
+- `index.html` contains the featured-project carousel and previews of the work and profile pages.
+- `work.html` contains the filterable index. All eight projects have their own case page.
+- `profile.html` and `contact.html` contain the biography, experience, and contact links.
+- `js/main.js` contains translations and gallery behavior. `css/style.css` contains the responsive layout.
+
+## Deployment
+
+The live site at **chetingkuo.com** is deployed through GitHub Pages. Preview and verify changes locally, commit the intended site files, then push the commit to the branch configured as the GitHub Pages publishing source. After the Pages deployment succeeds, verify the live site. Keep the custom domain in `CNAME`.
+
+If the local checkout has no Git remote, verify the publishing repository and branch before configuring a remote and pushing.

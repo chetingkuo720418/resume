@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Che-Ting Kuo’s engineering portfolio across applied AI, backend systems, and solutions architecture.">
+  <title>ATP · Multimodal AI integration — Che-Ting Kuo</title>
+  <link rel="icon" href="src/icon.ico">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body id="top" data-page-title="atpTitle">
+  <a class="skip" href="#main" data-copy="skip">Skip to content</a>
+  <header class="masthead">
+    <div class="site-header wrap">
+      <div class="identity">
+        <p class="identity-role" data-copy="portfolioRole">Engineering portfolio</p>
+        <a class="wordmark" href="index.html">CHE-TING KUO<span>.</span></a>
+      </div>
+      <p class="header-intro" data-copy="headerIntro">Applied AI, backend engineering, and solutions architecture.</p>
+      <nav aria-label="Main navigation" data-label="navigation">
+        <a href="work.html" data-copy="work">Work</a>
+        <a href="profile.html" data-copy="about">Profile</a>
+        <a href="contact.html" data-copy="contact">Contact</a>
+      </nav>
+      <div class="languages" role="group" aria-label="Language" data-label="language">
+        <button type="button" data-lang="en" lang="en" aria-label="English" aria-pressed="true">EN</button>
+        <button type="button" data-lang="ja" lang="ja" aria-label="日本語" aria-pressed="false">日本語</button>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+    <article class="wrap section case-page">
+      <a class="breadcrumb" href="work.html">← <span data-copy="work">Work</span></a>
+      <p data-copy="ai" class="eyebrow">Applied AI</p>
+      <h1 data-copy="atpTitle">ATP · Multimodal AI integration</h1>
+      <img class="detail-cover" src="src/atp-cover.jpg" alt="" width="640" height="640">
+      <div class="case-description">
+        <section class="case-section">
+          <h2 data-copy="atpSection1">Product context</h2>
+          <p data-copy="atpSection1Text1">ATP Token is an enterprise AI gateway for teams that use models from multiple providers. Its public product site describes a shared way to connect to models, grant access to projects, and track the credits those projects spend. The catalog spans text, embeddings, images, audio, and video. The gateway also accepts request formats familiar to developers using OpenAI, Anthropic, and Gemini. A team can choose a model for a particular workflow while managing access and usage at the project level.</p>
+        </section>
+        <section class="case-section">
+          <h2 data-copy="atpSection2">My contribution</h2>
+          <p data-copy="atpSection2Text1">My contribution was integrating AI services across those five modalities within the same project. The work involved services with different inputs and outputs. Text services handle prompts and language responses. Embedding services return numeric representations that can be used by tasks such as similarity search. Image, audio, and video services work with different media and may need inputs in forms that a text request never uses. The case is about bringing those services together so one project can make use of several types of AI capability.</p>
+          <p data-copy="atpSection2Text2">For a developer using a multimodal platform, selecting a model is only part of the workflow. It also matters what the request contains and what comes back. An embedding can be passed to another stage of an application, while an image may be the finished output a user sees. Video can involve a generation task whose result becomes available after the initial request. These differences explain what makes multimodal integration an engineering task. A platform can offer one place to start while the individual services retain the behaviors that make them useful.</p>
+        </section>
+        <section class="case-section">
+          <h2 data-copy="atpSection3">Enterprise use</h2>
+          <p data-copy="atpSection3Text1">Beyond model access, ATP Token’s public console gives organizations a way to structure work by workspace and project. Each project can have its own key, model permissions, and credit allocation. The console attributes requests to the relevant project, key, and model, so teams can review usage and spending at the level where it occurred. A project budget also gives teams a boundary for experiments. This matters when an application moves from testing a single provider to using multiple models for work shared by several people.</p>
+          <p data-copy="atpSection3Text2">The developer docs also describe an MCP integration for coding assistants. That entry point helps a developer check the model catalog and look up API guidance during development. Actual generation requests are made with a project key. Together, the catalog, developer tools, and console show how one product can serve people who build AI features and the teams responsible for overseeing how those features are used. My work on service integration addressed the part of that experience where an application needs to communicate with multiple kinds of models.</p>
+        </section>
+        <section class="case-section">
+          <h2 data-copy="atpSection4">Example workflow</h2>
+          <p data-copy="atpSection4Text1">Consider a product team evaluating language responses, semantic search, and generated visuals for one application. The language model produces the response, the embedding model represents content for search, and the image model generates an asset. Each step has a different output and a different job in the application. ATP Token puts those capabilities in one product catalog. The multimodal integration work I contributed to addressed the underlying need to bring services with those different jobs into one project.</p>
+        </section>
+        <a class="outline-link" href="https://atptoken.ai/"><span data-copy="atpWebsite">Visit ATP Token</span> <span aria-hidden="true">↗</span></a>
+      </div>
+      <nav class="case-nav" aria-label="Project navigation" data-label="projectNavigation">
+        <a href="citisocial.html">← <span data-copy="previous">Previous</span></a>
+        <a href="work.html" data-copy="backToWork">Back to work</a>
+        <a href="mlytics.html"><span data-copy="next">Next</span> →</a>
+      </nav>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-intro">
+      <h2 class="section-title" data-copy="contact">Contact</h2>
+      <p data-copy="contactBody">Open to applied AI, backend engineering, and solutions architecture opportunities.</p>
+      <a class="outline-link" href="contact.html"><span data-copy="getInTouch">Get in touch</span> <span aria-hidden="true">↗</span></a>
+    </div>
+    <div class="wrap footer-bar">
+      <a class="wordmark" href="index.html">CHE-TING KUO<span>.</span></a>
+      <div class="contact-links">
+        <a href="work.html" data-copy="work">Work</a>
+        <a href="profile.html" data-copy="about">Profile</a>
+        <a href="https://www.linkedin.com/in/che-ting-kuo-2689a040">LinkedIn ↗</a>
+        <a href="https://www.github.com/chetingkuo720418">GitHub ↗</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

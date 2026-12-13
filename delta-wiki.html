@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Che-Ting Kuo’s engineering portfolio across applied AI, backend systems, and solutions architecture.">
+  <title>Delta · LLM Wiki — Che-Ting Kuo</title>
+  <link rel="icon" href="src/icon.ico">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body id="top" data-page-title="deltaTitle">
+  <a class="skip" href="#main" data-copy="skip">Skip to content</a>
+  <header class="masthead">
+    <div class="site-header wrap">
+      <div class="identity">
+        <p class="identity-role" data-copy="portfolioRole">Engineering portfolio</p>
+        <a class="wordmark" href="index.html">CHE-TING KUO<span>.</span></a>
+      </div>
+      <p class="header-intro" data-copy="headerIntro">Applied AI, backend engineering, and solutions architecture.</p>
+      <nav aria-label="Main navigation" data-label="navigation">
+        <a href="work.html" data-copy="work">Work</a>
+        <a href="profile.html" data-copy="about">Profile</a>
+        <a href="contact.html" data-copy="contact">Contact</a>
+      </nav>
+      <div class="languages" role="group" aria-label="Language" data-label="language">
+        <button type="button" data-lang="en" lang="en" aria-label="English" aria-pressed="true">EN</button>
+        <button type="button" data-lang="ja" lang="ja" aria-label="日本語" aria-pressed="false">日本語</button>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+    <article class="wrap section case-page">
+      <a class="breadcrumb" href="work.html">← <span data-copy="work">Work</span></a>
+      <p data-copy="ai" class="eyebrow">Applied AI</p>
+      <h1 data-copy="deltaTitle">Delta · LLM Wiki</h1>
+      <img class="detail-cover" src="src/delta-wiki-cover.jpg" alt="" width="640" height="640">
+      <div class="case-description">
+        <section class="case-section">
+          <h2 data-copy="deltaSection1">A wiki compiled from sources</h2>
+          <p data-copy="deltaSection1Text">Delta is a personal LLM wiki for learning basic electrical engineering. It brings together video transcripts, web material, papers, and repositories, then uses a model to compile the source material into linked Markdown notes. The vault keeps raw material, source notes, concept pages, indexes, and query-derived outputs in different collections. Video notes include timestamped links so a reader can go directly to the original explanation.</p>
+        </section>
+        <section class="case-section">
+          <h2 data-copy="deltaSection2">Ingest, compile, query, and maintain</h2>
+          <p data-copy="deltaSection2Text">The workflow starts with ingestion and compilation. Queries can produce answers or other artifacts that are saved for future use. A maintenance pass checks for broken links, orphaned notes, and missing index entries, feeding those findings back into compilation. The vault uses linked documents and full-text search. The workflow does not require a vector database or embedding pipeline.</p>
+        </section>
+        <section class="case-section">
+          <h2 data-copy="deltaSection3">Access from remote assistants</h2>
+          <p data-copy="deltaSection3Text">Remote assistants reach the read-only vault through the Model Context Protocol (MCP). They can search the collection or retrieve a specific note. The client receives a short guide and a concept inventory on connection, which helps it find the right material. Remote access uses invitation-based OAuth authorization. Search screening and limits on which notes can be read provide additional checks.</p>
+        </section>
+      </div>
+      <nav class="case-nav" aria-label="Project navigation" data-label="projectNavigation">
+        <a href="kiyoi.html">← <span data-copy="previous">Previous</span></a>
+        <a href="work.html" data-copy="backToWork">Back to work</a>
+        <a href="market-intelligence.html"><span data-copy="next">Next</span> →</a>
+      </nav>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-intro">
+      <h2 class="section-title" data-copy="contact">Contact</h2>
+      <p data-copy="contactBody">Open to applied AI, backend engineering, and solutions architecture opportunities.</p>
+      <a class="outline-link" href="contact.html"><span data-copy="getInTouch">Get in touch</span> <span aria-hidden="true">↗</span></a>
+    </div>
+    <div class="wrap footer-bar">
+      <a class="wordmark" href="index.html">CHE-TING KUO<span>.</span></a>
+      <div class="contact-links">
+        <a href="work.html" data-copy="work">Work</a>
+        <a href="profile.html" data-copy="about">Profile</a>
+        <a href="https://www.linkedin.com/in/che-ting-kuo-2689a040">LinkedIn ↗</a>
+        <a href="https://www.github.com/chetingkuo720418">GitHub ↗</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

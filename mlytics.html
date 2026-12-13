@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Che-Ting Kuo’s engineering portfolio across applied AI, backend systems, and solutions architecture.">
+  <title>mlytics · Real-time data pipeline — Che-Ting Kuo</title>
+  <link rel="icon" href="src/icon.ico">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body id="top" data-page-title="pipelineTitle">
+  <a class="skip" href="#main" data-copy="skip">Skip to content</a>
+  <header class="masthead">
+    <div class="site-header wrap">
+      <div class="identity">
+        <p class="identity-role" data-copy="portfolioRole">Engineering portfolio</p>
+        <a class="wordmark" href="index.html">CHE-TING KUO<span>.</span></a>
+      </div>
+      <p class="header-intro" data-copy="headerIntro">Applied AI, backend engineering, and solutions architecture.</p>
+      <nav aria-label="Main navigation" data-label="navigation">
+        <a href="work.html" data-copy="work">Work</a>
+        <a href="profile.html" data-copy="about">Profile</a>
+        <a href="contact.html" data-copy="contact">Contact</a>
+      </nav>
+      <div class="languages" role="group" aria-label="Language" data-label="language">
+        <button type="button" data-lang="en" lang="en" aria-label="English" aria-pressed="true">EN</button>
+        <button type="button" data-lang="ja" lang="ja" aria-label="日本語" aria-pressed="false">日本語</button>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+    <article class="wrap section case-page">
+      <a class="breadcrumb" href="work.html">← <span data-copy="work">Work</span></a>
+      <p data-copy="data" class="eyebrow">Backend & data infrastructure</p>
+      <h1 data-copy="pipelineTitle">mlytics · Real-time data pipeline</h1>
+      <img class="detail-cover" src="src/pipeline-cover.jpg" alt="" width="640" height="640">
+      <div class="case-description">
+        <section class="case-section">
+          <h2 data-copy="mlyticsSection1">Platform and role</h2>
+          <p data-copy="mlyticsSection1Text1">As a software architect at mlytics, I combined architecture and hands-on engineering for an enterprise platform that optimized delivery across multiple content delivery networks. The platform brought together edge delivery, application services, and data processing. My responsibilities spanned designing and building backend services, planning deployments across cloud providers, and delivering technical solutions to customers. I designed and delivered more than eight microservices in six months, giving the team a service foundation for developing enterprise web applications on a short schedule.</p>
+          <p data-copy="mlyticsSection1Text2">That service work and the logging pipeline addressed different needs of the same product. The microservices supported application development, while the pipeline handled operational data at a much higher volume. My architecture work covered both kinds of workloads, including where to deploy them.</p>
+        </section>
+        <section class="case-section">
+          <h2 data-copy="mlyticsSection2">Real-time analytics</h2>
+          <p data-copy="mlyticsSection2Text1">I built the log-processing pipeline with Apache Kafka and Apache Spark. Kafka handled ingestion, while Spark processed the incoming stream for real-time analytics. The system handled more than 500,000 log entries per minute. The distinction between ingestion and computation was central to the design. Kafka provided a place for events to enter the system, and Spark carried out the processing needed to make the stream usable for analysis. The throughput figure refers to this logging system. The live-streaming project below had a separate measure of scale.</p>
+        </section>
+        <section class="case-section">
+          <h2 data-copy="mlyticsSection3">Multi-cloud and live streaming</h2>
+          <p data-copy="mlyticsSection3Text1">I designed deployments spanning Microsoft Azure, AWS, Google Cloud, Tencent Cloud, and Alibaba Cloud. The deployments supported redundancy and gave the platform options across cloud environments. I also led multi-CDN implementations and guided enterprise customers through onboarding and technical delivery. That combination let me work on both the platform architecture and the details that mattered when a customer adopted the solution. Cloud providers supplied the deployment environments, while the CDN layer addressed how content reached end users.</p>
+          <p data-copy="mlyticsSection3Text2">A separate delivery project was Foxconn’s live-streaming platform for audiences across China. I designed the architecture and delivered a system that supported 50,000 concurrent viewers. The project brought together traffic routing across Google Cloud and AWS, management for IoT devices, and AI features. Routing was one part of a broader delivery problem that also involved the devices and supporting software behind the live service. The result was an example of how I applied cloud architecture and hands-on delivery to a workload with a concrete audience requirement.</p>
+        </section>
+        <section class="case-section">
+          <h2 data-copy="mlyticsSection4">Customer delivery and technologies</h2>
+          <p data-copy="mlyticsSection4Text1">I worked with sales and engineering throughout requirements discovery, technical demonstrations, competitor evaluation, and architecture proposals. Those conversations connected what customers needed from delivery or analytics with what the platform could support. I stayed involved as the discussion moved from a proposed architecture to implementation and onboarding. That continuity is an important part of the role. It requires enough technical depth to explain how the system works and enough context to make architecture decisions that fit the customer’s deployment.</p>
+          <p data-copy="mlyticsSection4Text2">Core technologies included Python, Django, PySpark, Apache Spark, and Apache Kafka. The work combined microservice development, stream processing, multi-cloud deployment, and multi-CDN delivery. Each of those areas had a distinct job, from building enterprise application services to analyzing delivery logs and helping customers adopt the platform in their own operating environment.</p>
+        </section>
+      </div>
+      <nav class="case-nav" aria-label="Project navigation" data-label="projectNavigation">
+        <a href="atp.html">← <span data-copy="previous">Previous</span></a>
+        <a href="work.html" data-copy="backToWork">Back to work</a>
+        <a href="aocp.html"><span data-copy="next">Next</span> →</a>
+      </nav>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-intro">
+      <h2 class="section-title" data-copy="contact">Contact</h2>
+      <p data-copy="contactBody">Open to applied AI, backend engineering, and solutions architecture opportunities.</p>
+      <a class="outline-link" href="contact.html"><span data-copy="getInTouch">Get in touch</span> <span aria-hidden="true">↗</span></a>
+    </div>
+    <div class="wrap footer-bar">
+      <a class="wordmark" href="index.html">CHE-TING KUO<span>.</span></a>
+      <div class="contact-links">
+        <a href="work.html" data-copy="work">Work</a>
+        <a href="profile.html" data-copy="about">Profile</a>
+        <a href="https://www.linkedin.com/in/che-ting-kuo-2689a040">LinkedIn ↗</a>
+        <a href="https://www.github.com/chetingkuo720418">GitHub ↗</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

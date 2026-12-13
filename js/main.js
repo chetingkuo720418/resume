@@ -152,7 +152,6 @@ const defaultLabels = new Map(labelElements.map((element) => [element, element.g
 function setupShowcase(showcase) {
   const slides = [...showcase.querySelectorAll(".slide")];
   const controls = showcase.querySelector(".showcase-controls");
-  const caption = showcase.querySelector(".current-caption");
   const announcement = showcase.querySelector('[role="status"]');
   let current = 0;
 
@@ -171,10 +170,9 @@ function setupShowcase(showcase) {
       slide.tabIndex = slide === active ? 0 : -1;
     });
 
-    const title = document.getElementById(active.getAttribute("aria-labelledby")).textContent;
-    caption.href = active.getAttribute("href");
-    caption.firstElementChild.textContent = title;
-    if (announce) announcement.textContent = title;
+    if (announce) {
+      announcement.textContent = document.getElementById(active.getAttribute("aria-labelledby")).textContent;
+    }
   }
 
   for (const button of controls.querySelectorAll("[data-step]")) {
@@ -199,11 +197,29 @@ function setupShowcase(showcase) {
   }
 
   controls.hidden = false;
-  return () => showProject(current);
+  showProject(current);
 }
 
 const showcase = document.querySelector(".showcase");
-const refreshCaption = showcase ? setupShowcase(showcase) : null;
+if (showcase) setupShowcase(showcase);
+
+for (const portrait of document.querySelectorAll(".portrait-frame")) {
+  portrait.addEventListener("pointermove", (event) => {
+    if (event.pointerType !== "mouse") return;
+    const bounds = portrait.getBoundingClientRect();
+    const horizontal = (event.clientX - bounds.left) / bounds.width - .5;
+    const vertical = (event.clientY - bounds.top) / bounds.height - .5;
+    portrait.style.setProperty("--face-x", (horizontal * 34) + "px");
+    portrait.style.setProperty("--face-y", (vertical * 24) + "px");
+    portrait.style.setProperty("--face-angle", (horizontal * 15) + "deg");
+  });
+
+  portrait.addEventListener("pointerleave", () => {
+    for (const property of ["--face-x", "--face-y", "--face-angle"]) {
+      portrait.style.removeProperty(property);
+    }
+  });
+}
 
 const filters = document.querySelector(".filters");
 if (filters) {
@@ -255,7 +271,6 @@ function setLanguage(language) {
     const page = href.split("?")[0];
     link.setAttribute("href", page + "?lang=" + encodeURIComponent(language) + (fragment ? "#" + fragment : ""));
   }
-  refreshCaption?.();
 }
 
 let savedLanguage;

@@ -114,30 +114,13 @@ h1, h2, h3 { line-height: 1.1; }
 .portrait figcaption span + span { margin-left: .55rem; }
 .profile-name { font-size: clamp(1.6rem, 5vw, 4.1rem); font-weight: 900; line-height: 1.06; letter-spacing: -.065em; }
 .about-intro { margin-top: 1rem; max-width: 34rem; }
-.experience { list-style: none; padding: 0; margin: 1rem 0 0; }
-.experience li { display: flex; justify-content: space-between; align-items: baseline; gap: .75rem; padding-block: .7rem; border-bottom: 1px solid var(--line); }
-.experience strong, .experience div span { display: block; }
-.experience div span, .dates { font-size: .87rem; color: var(--muted); }
-.dates { white-space: nowrap; }
-.experience-section, .work-experience { border-top: 1px solid var(--line); }
-.experience-entry { max-width: 54rem; margin-inline: auto; padding-block: 2rem; border-bottom: 1px solid var(--line); scroll-margin-top: 8rem; }
-.experience-entry h3 { font-size: clamp(1.45rem, 4vw, 2.15rem); }
-.experience-role { margin-top: .35rem; font-weight: 800; }
-.experience-meta { color: var(--muted); font-size: .88rem; margin-block: .3rem .9rem; }
-.experience-entry ul { padding-inline-start: 1.3rem; }
-.experience-entry li + li { margin-top: .35rem; }
-.experience-stack { font-size: .91rem; }
-.experience-index { list-style: none; padding: 0; margin: 1.5rem 0 0; max-width: 54rem; }
-.experience-index li { border-top: 1px solid var(--line); }
-.experience-index a { display: flex; flex-wrap: wrap; align-items: baseline; gap: .25rem 1rem; padding-block: .7rem; text-decoration: none; }
-.experience-index a:hover { text-decoration: underline; }
-.experience-index a span:not([aria-hidden]) { color: var(--muted); }
 .case-page { max-width: 62rem; }
 .breadcrumb { font-weight: 750; }
 .case-page h1 { font-size: clamp(2rem, 5.8vw, 4.25rem); margin-block: .6rem 2rem; font-weight: 900; letter-spacing: -.05em; }
 .detail-cover { border: 2px solid var(--ink); border-radius: 1rem; display: block; width: min(100%, 40rem); height: auto; margin-inline: auto; }
 .case-description { margin: 2rem auto; max-width: 40rem; }
 .case-description p + p { margin-top: 1rem; }
+.case-meta { color: var(--muted); font-weight: 700; margin-bottom: 1.5rem; }
 .case-section + .case-section { margin-top: 2.25rem; }
 .case-section h2 { font-size: clamp(1.3rem, 3vw, 1.75rem); margin-bottom: .65rem; }
 .case-nav { display: flex; justify-content: space-between; gap: .8rem; border-top: 2px solid var(--ink); padding-top: 1.25rem; font-weight: 750; }

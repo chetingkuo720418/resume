@@ -73,3 +73,11 @@ Website asset: `src/citisocial-cover.jpg`
 ```text
 Square 1:1 original software portfolio illustration, contemporary Japanese editorial style. A small cobalt storefront window receives colorful product tiles from a cheerful orange recommendation machine. Add one shopping bag with a simple star and sparse yellow and grass-green accents. Warm white background, thick charcoal outlines, simple readable flat shapes, playful restrained composition. No gradients, realism, words, letters, numbers, logos, border, or watermark.
 ```
+
+## EdgeNext APAC
+
+Website asset: `src/edgenext-cover.jpg`
+
+```text
+Square 1:1 original website portfolio illustration in a cohesive contemporary Japanese editorial style. Draw a friendly tiny network architect with dark rectangular glasses arranging thick black cables between two compact cobalt edge-network machines and three bright simple cloud symbols. Include a small grass-green and yellow route diagram on the workbench, with no words. Warm white background, thick black outlines, bright flat limited colors, simple readable shapes, generous white corners. No realistic lighting, gradients, text, letters, numbers, logos, border, or watermark.
+```

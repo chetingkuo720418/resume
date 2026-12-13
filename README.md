@@ -3,8 +3,8 @@
 A static portfolio in English and Japanese. Open `index.html` directly in a browser to preview it. The site needs no build step.
 
 - `index.html` contains the featured-project carousel and previews of the work and profile pages.
-- `work.html` contains the filterable index. All eight projects have their own case page.
-- `profile.html` and `contact.html` contain the biography, experience, and contact links.
+- `work.html` contains the filterable index. All nine projects have their own case page.
+- `profile.html` and `contact.html` contain the biography and contact links.
 - `js/main.js` contains translations and gallery behavior. `css/style.css` contains the responsive layout.
 
 ## Deployment

@@ -12,3 +12,5 @@ A static portfolio in English and Japanese. Open `index.html` directly in a brow
 The live site at **chetingkuo.com** is deployed through GitHub Pages. Preview and verify changes locally, commit the intended site files, then push the commit to the branch configured as the GitHub Pages publishing source. After the Pages deployment succeeds, verify the live site. Keep the custom domain in `CNAME`.
 
 If the local checkout has no Git remote, verify the publishing repository and branch before configuring a remote and pushing.
+
+When changing the shared stylesheet or script, bump its `?v=` value in every HTML page so deployed HTML loads the matching asset through the CDN.

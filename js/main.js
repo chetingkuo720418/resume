@@ -105,6 +105,7 @@ const translations = {
     fullStack: "フルスタック開発",
     kiyoiTitle: "KIYOI · フルスタックのアーキテクチャ設計",
     skip: "本文へ移動",
+    footerNavigation: "フッターナビゲーション",
     navigation: "メインナビゲーション",
     featured: "注目プロジェクト",
     previous: "前へ",

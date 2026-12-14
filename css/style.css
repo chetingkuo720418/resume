@@ -117,9 +117,9 @@ h1, h2, h3 { line-height: 1.1; }
   content: "";
   position: absolute;
   inset: 0;
-  border: 3px solid var(--ink);
-  border-top-color: var(--accent);
-  border-right-color: var(--accent);
+  border: 3px solid var(--portrait-ring-base, var(--ink));
+  border-top-color: var(--portrait-ring-tip, var(--ink));
+  border-right-color: var(--portrait-ring-tip, var(--ink));
   border-radius: 50%;
   animation: var(--portrait-spinning, none);
   pointer-events: none;
@@ -129,12 +129,16 @@ h1, h2, h3 { line-height: 1.1; }
 .portrait-gust { opacity: var(--gust-visible, 0); }
 .portrait-frame[aria-pressed="true"], .portrait-frame:focus-visible {
   --gust-visible: 1;
+  --portrait-ring-base: transparent;
+  --portrait-ring-tip: var(--accent);
   --portrait-spinning: portrait-ring-spin 1.15s linear infinite;
   --wind-animation: portrait-wind .65s ease-out 2 both;
 }
 @media (hover: hover) {
   .portrait-frame:hover {
     --gust-visible: 1;
+    --portrait-ring-base: transparent;
+    --portrait-ring-tip: var(--accent);
     --portrait-spinning: portrait-ring-spin 1.15s linear infinite;
     --wind-animation: portrait-wind .65s ease-out 2 both;
   }

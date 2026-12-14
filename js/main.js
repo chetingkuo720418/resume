@@ -1,5 +1,7 @@
 const translations = {
   ja: {
+    menu: "メニュー",
+    closeMenu: "閉じる",
     portraitGust: "ポートレートの風エフェクト",
     solutionsArchitecture: "ソリューション設計",
     edgeNextTitle: "EdgeNext APAC · エッジクラウドのコンサルティング",
@@ -117,6 +119,48 @@ const labelElements = [...document.querySelectorAll("[data-label]")];
 const languageButtons = [...document.querySelectorAll("[data-lang]")];
 const defaultCopy = new Map(copyElements.map((element) => [element, element.textContent]));
 const defaultLabels = new Map(labelElements.map((element) => [element, element.getAttribute("aria-label")]));
+let firstVisit = true;
+try {
+  firstVisit = sessionStorage.getItem("portfolio-opened") !== "yes";
+  sessionStorage.setItem("portfolio-opened", "yes");
+} catch {
+  // A blocked storage API still allows the opening animation.
+}
+
+if (firstVisit && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  const loader = document.createElement("div");
+  loader.className = "opening-loader";
+  loader.setAttribute("aria-hidden", "true");
+  const mark = document.createElement("span");
+  mark.textContent = "CHE-TING KUO";
+  loader.append(mark);
+  document.body.prepend(loader);
+  loader.addEventListener("animationend", (event) => {
+    if (event.target === loader) loader.remove();
+  });
+}
+
+const menu = document.querySelector(".menu-toggle");
+const menuLabel = menu.firstElementChild;
+const nav = document.getElementById("masthead-nav");
+menu.hidden = false;
+nav.classList.add("menu-ready");
+
+function setMenu(open) {
+  menu.setAttribute("aria-expanded", String(open));
+  menuLabel.textContent = open
+    ? translations[document.documentElement.lang]?.closeMenu ?? "Close"
+    : translations[document.documentElement.lang]?.menu ?? "Menu";
+}
+
+menu.addEventListener("click", () => setMenu(menu.getAttribute("aria-expanded") !== "true"));
+document.addEventListener("keydown", (event) => {
+  if (event.key === "Escape" && menu.getAttribute("aria-expanded") === "true") {
+    setMenu(false);
+    menu.focus();
+  }
+});
+
 function setupShowcase(showcase) {
   const slides = [...showcase.querySelectorAll(".slide")];
   const controls = showcase.querySelector(".showcase-controls");
@@ -222,6 +266,8 @@ function setLanguage(language) {
   for (const button of languageButtons) {
     button.setAttribute("aria-pressed", String(button.dataset.lang === language));
   }
+
+  setMenu(menu.getAttribute("aria-expanded") === "true");
 
   for (const link of localPageLinks) {
     const [href, fragment] = link.getAttribute("href").split("#");

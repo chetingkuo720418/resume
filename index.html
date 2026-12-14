@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Che-Ting Kuo’s engineering portfolio across applied AI, backend systems, and solutions architecture.">
-  <title>Che-Ting Kuo — Engineering Portfolio</title>
+  <title>Profile — Che-Ting Kuo</title>
   <link rel="icon" href="src/icon.ico">
-  <link rel="stylesheet" href="css/style.css?v=portrait-ring-1">
-  <script src="js/main.js?v=portrait-gust-1" defer></script>
+  <link rel="stylesheet" href="css/style.css?v=profile-entry-1">
+  <script src="js/main.js?v=profile-entry-1" defer></script>
 </head>
-<body id="top">
+<body id="top" data-page-title="about">
   <a class="skip" href="#main" data-copy="skip">Skip to content</a>
   <header class="masthead">
     <div class="site-header wrap">
@@ -18,10 +18,15 @@
         <a class="wordmark" href="index.html">CHE-TING KUO<span>.</span></a>
       </div>
       <p class="header-intro" data-copy="headerIntro">Applied AI, backend engineering, and solutions architecture.</p>
-      <nav aria-label="Main navigation" data-label="navigation">
-        <a href="work.html" data-copy="work">Work</a>
-        <a href="profile.html" data-copy="about">Profile</a>
-        <a href="contact.html" data-copy="contact">Contact</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="masthead-nav" hidden><span data-copy="menu">Menu</span><span class="menu-mark" aria-hidden="true"></span></button>
+      <nav id="masthead-nav" aria-label="Main navigation" data-label="navigation">
+        <a href="work.html"><span data-copy="work">Work</span></a>
+        <a href="profile.html" aria-current="page"><span data-copy="about">Profile</span></a>
+        <a href="contact.html"><span data-copy="contact">Contact</span></a>
+        <div class="masthead-social">
+          <a class="social-icon" href="https://www.linkedin.com/in/che-ting-kuo-2689a040" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M5.2 8.4H2.1V22h3.1V8.4ZM3.65 2a1.8 1.8 0 1 0 0 3.6 1.8 1.8 0 0 0 0-3.6ZM9 8.4h3v1.9c.6-1.3 1.9-2.2 4-2.2 3.4 0 5 2.1 5 5.7V22h-3.2v-7.6c0-2-.7-3.1-2.4-3.1-1.9 0-3.2 1.3-3.2 3.5V22H9V8.4Z"/></svg></a>
+          <a class="social-icon" href="https://www.github.com/chetingkuo720418" aria-label="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.87c-2.78.6-3.37-1.18-3.37-1.18-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.35 1.09 2.92.83.09-.65.35-1.09.64-1.34-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.6 9.6 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85V21c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg></a>
+        </div>
       </nav>
       <div class="languages" role="group" aria-label="Language" data-label="language">
         <button type="button" data-lang="en" lang="en" aria-label="English" aria-pressed="true">EN</button>
@@ -30,87 +35,8 @@
     </div>
   </header>
   <main id="main">
-    <section class="showcase" id="featured" aria-label="Featured projects" data-label="featured">
-      <h1 class="visually-hidden" data-copy="featuredHeading">Featured projects</h1>
-      <div class="showcase-stage">
-        <a class="slide" data-position="current" href="atp.html" aria-labelledby="atp-title"><img src="src/atp-cover.jpg" alt="" width="640" height="640"><span class="cover-overlay" aria-hidden="true"><span data-copy="atpTitle">ATP · Multimodal AI integration</span><span class="overlay-arrow">↗</span></span></a>
-        <a class="slide" data-position="next" href="mlytics.html" aria-labelledby="mlytics-title" tabindex="-1"><img src="src/pipeline-cover.jpg" alt="" width="640" height="640"><span class="cover-overlay" aria-hidden="true"><span data-copy="pipelineTitle">mlytics · Real-time data pipeline</span><span class="overlay-arrow">↗</span></span></a>
-        <a class="slide" href="aocp.html" aria-labelledby="aocp-title" tabindex="-1" hidden><img src="src/aocp-cover.jpg" alt="" width="640" height="640"><span class="cover-overlay" aria-hidden="true"><span data-copy="javaTitle">AOCP · Feature development & system maintenance</span><span class="overlay-arrow">↗</span></span></a>
-        <a class="slide" href="kiyoi.html" aria-labelledby="kiyoi-title" tabindex="-1" hidden><img src="src/kiyoi-cover.jpg" alt="" width="640" height="640"><span class="cover-overlay" aria-hidden="true"><span data-copy="kiyoiTitle">KIYOI · Full-stack system architecture</span><span class="overlay-arrow">↗</span></span></a>
-        <a class="slide" href="delta-wiki.html" aria-labelledby="delta-wiki-title" tabindex="-1" hidden><img src="src/delta-wiki-cover.jpg" alt="" width="640" height="640"><span class="cover-overlay" aria-hidden="true"><span data-copy="deltaTitle">Delta · LLM Wiki</span><span class="overlay-arrow">↗</span></span></a>
-        <a class="slide" href="market-intelligence.html" aria-labelledby="market-intelligence-title" tabindex="-1" hidden><img src="src/market-intelligence-cover.jpg" alt="" width="640" height="640"><span class="cover-overlay" aria-hidden="true"><span data-copy="marketTitle">AI Market Intelligence</span><span class="overlay-arrow">↗</span></span></a>
-        <a class="slide" href="vextapp.html" aria-labelledby="vextapp-title" tabindex="-1" hidden><img src="src/vextapp-cover.jpg" alt="" width="640" height="640"><span class="cover-overlay" aria-hidden="true"><span data-copy="vextAppTitle">VextApp · Enterprise AI workflows</span><span class="overlay-arrow">↗</span></span></a>
-        <a class="slide" href="citisocial.html" aria-labelledby="citisocial-title" tabindex="-1" hidden><img src="src/citisocial-cover.jpg" alt="" width="640" height="640"><span class="cover-overlay" aria-hidden="true"><span data-copy="citiTitle">citisocial · E-commerce recommendations</span><span class="overlay-arrow">↗</span></span></a>
-        <a class="slide" data-position="previous" href="edgenext.html" aria-labelledby="edgenext-title" tabindex="-1"><img src="src/edgenext-cover.jpg" alt="" width="640" height="640"><span class="cover-overlay" aria-hidden="true"><span data-copy="edgeNextTitle">EdgeNext APAC · Edge cloud consulting</span><span class="overlay-arrow">↗</span></span></a>
-      </div>
-      <div class="showcase-controls wrap" hidden>
-        <button type="button" data-step="-1"><span aria-hidden="true">←</span><span data-copy="previous">Previous</span></button>
-        <button type="button" data-step="1"><span data-copy="next">Next</span><span aria-hidden="true">→</span></button>
-      </div>
-      <p class="visually-hidden" role="status"></p>
-    </section>
-
-    <section class="wrap section work-section" id="work" aria-labelledby="work-title">
-      <h2 class="section-title" id="work-title" data-copy="work">Work</h2>
-      <div class="filters" role="group" aria-label="Filter projects" data-label="filter" hidden>
-        <button type="button" data-filter="all" aria-pressed="true"><span data-copy="all">All</span> <span class="filter-count">(9)</span></button>
-        <button type="button" data-filter="atp" aria-pressed="false"><span data-copy="ai">Applied AI</span> <span class="filter-count">(4)</span></button>
-        <button type="button" data-filter="mlytics" aria-pressed="false"><span data-copy="dataFilter">Data systems</span> <span class="filter-count">(1)</span></button>
-        <button type="button" data-filter="aocp" aria-pressed="false"><span data-copy="publicFilter">Public services</span> <span class="filter-count">(1)</span></button>
-        <button type="button" data-filter="kiyoi" aria-pressed="false"><span data-copy="fullStack">Full-stack engineering</span> <span class="filter-count">(2)</span></button>
-        <button type="button" data-filter="solutions" aria-pressed="false"><span data-copy="solutionsArchitecture">Solutions architecture</span> <span class="filter-count">(1)</span></button>
-      </div>
-      <div class="work-grid">
-      <article class="case" data-category="atp">
-        <a class="cover-link" href="atp.html" aria-labelledby="atp-title"><img class="case-cover" src="src/atp-cover.jpg" alt="" width="640" height="640" loading="lazy"><span class="cover-overlay" aria-hidden="true"><span data-copy="atpTitle">ATP · Multimodal AI integration</span><span class="overlay-arrow">↗</span></span></a>
-        <p data-copy="ai" class="eyebrow">Applied AI</p>
-        <h3 id="atp-title"><span data-copy="atpTitle">ATP · Multimodal AI integration</span></h3>
-      </article>
-      <article class="case" data-category="mlytics">
-        <a class="cover-link" href="mlytics.html" aria-labelledby="mlytics-title"><img class="case-cover" src="src/pipeline-cover.jpg" alt="" width="640" height="640" loading="lazy"><span class="cover-overlay" aria-hidden="true"><span data-copy="pipelineTitle">mlytics · Real-time data pipeline</span><span class="overlay-arrow">↗</span></span></a>
-        <p data-copy="data" class="eyebrow">Backend & data infrastructure</p>
-        <h3 id="mlytics-title"><span data-copy="pipelineTitle">mlytics · Real-time data pipeline</span></h3>
-      </article>
-      <article class="case" data-category="aocp">
-        <a class="cover-link" href="aocp.html" aria-labelledby="aocp-title"><img class="case-cover" src="src/aocp-cover.jpg" alt="" width="640" height="640" loading="lazy"><span class="cover-overlay" aria-hidden="true"><span data-copy="javaTitle">AOCP · Feature development & system maintenance</span><span class="overlay-arrow">↗</span></span></a>
-        <p data-copy="delivery" class="eyebrow">Software delivery & operations</p>
-        <h3 id="aocp-title"><span data-copy="javaTitle">AOCP · Feature development & system maintenance</span></h3>
-      </article>
-      <article class="case" data-category="kiyoi">
-        <a class="cover-link" href="kiyoi.html" aria-labelledby="kiyoi-title"><img class="case-cover" src="src/kiyoi-cover.jpg" alt="" width="640" height="640" loading="lazy"><span class="cover-overlay" aria-hidden="true"><span data-copy="kiyoiTitle">KIYOI · Full-stack system architecture</span><span class="overlay-arrow">↗</span></span></a>
-        <p data-copy="fullStack" class="eyebrow">Full-stack engineering</p>
-        <h3 id="kiyoi-title"><span data-copy="kiyoiTitle">KIYOI · Full-stack system architecture</span></h3>
-      </article>
-      <article class="case" data-category="atp">
-        <a class="cover-link" href="delta-wiki.html" aria-labelledby="delta-wiki-title"><img class="case-cover" src="src/delta-wiki-cover.jpg" alt="" width="640" height="640" loading="lazy"><span class="cover-overlay" aria-hidden="true"><span data-copy="deltaTitle">Delta · LLM Wiki</span><span class="overlay-arrow">↗</span></span></a>
-        <p data-copy="ai" class="eyebrow">Applied AI</p>
-        <h3 id="delta-wiki-title"><span data-copy="deltaTitle">Delta · LLM Wiki</span></h3>
-      </article>
-      <article class="case" data-category="atp">
-        <a class="cover-link" href="market-intelligence.html" aria-labelledby="market-intelligence-title"><img class="case-cover" src="src/market-intelligence-cover.jpg" alt="" width="640" height="640" loading="lazy"><span class="cover-overlay" aria-hidden="true"><span data-copy="marketTitle">AI Market Intelligence</span><span class="overlay-arrow">↗</span></span></a>
-        <p data-copy="ai" class="eyebrow">Applied AI</p>
-        <h3 id="market-intelligence-title"><span data-copy="marketTitle">AI Market Intelligence</span></h3>
-      </article>
-      <article class="case" data-category="atp">
-        <a class="cover-link" href="vextapp.html" aria-labelledby="vextapp-title"><img class="case-cover" src="src/vextapp-cover.jpg" alt="" width="640" height="640" loading="lazy"><span class="cover-overlay" aria-hidden="true"><span data-copy="vextAppTitle">VextApp · Enterprise AI workflows</span><span class="overlay-arrow">↗</span></span></a>
-        <p data-copy="ai" class="eyebrow">Applied AI</p>
-        <h3 id="vextapp-title"><span data-copy="vextAppTitle">VextApp · Enterprise AI workflows</span></h3>
-      </article>
-      <article class="case" data-category="kiyoi">
-        <a class="cover-link" href="citisocial.html" aria-labelledby="citisocial-title"><img class="case-cover" src="src/citisocial-cover.jpg" alt="" width="640" height="640" loading="lazy"><span class="cover-overlay" aria-hidden="true"><span data-copy="citiTitle">citisocial · E-commerce recommendations</span><span class="overlay-arrow">↗</span></span></a>
-        <p data-copy="fullStack" class="eyebrow">Full-stack engineering</p>
-        <h3 id="citisocial-title"><span data-copy="citiTitle">citisocial · E-commerce recommendations</span></h3>
-      </article>
-      <article class="case" data-category="solutions">
-        <a class="cover-link" href="edgenext.html" aria-labelledby="edgenext-title"><img class="case-cover" src="src/edgenext-cover.jpg" alt="" width="640" height="640" loading="lazy"><span class="cover-overlay" aria-hidden="true"><span data-copy="edgeNextTitle">EdgeNext APAC · Edge cloud consulting</span><span class="overlay-arrow">↗</span></span></a>
-        <p data-copy="solutionsArchitecture" class="eyebrow">Solutions architecture</p>
-        <h3 id="edgenext-title"><span data-copy="edgeNextTitle">EdgeNext APAC · Edge cloud consulting</span></h3>
-      </article>
-      </div>
-      <a class="outline-link" href="work.html"><span data-copy="viewAll">View all work</span> <span aria-hidden="true">↗</span></a>
-    </section>
     <section id="about" class="wrap section profile-section" aria-labelledby="about-title">
-      <h2 class="section-title" id="about-title" data-copy="about">Profile</h2>
+      <h1 class="section-title" id="about-title" data-copy="about">Profile</h1>
       <div class="profile-card">
         <figure class="portrait">
           <button class="portrait-frame" type="button" aria-label="Portrait wind effect" data-label="portraitGust" aria-pressed="false">
@@ -125,7 +51,7 @@
           <p class="identity-role" data-copy="portfolioRole">Engineering portfolio</p>
           <p class="profile-name">Che-Ting Kuo</p>
           <p class="about-intro" data-copy="bio">I’ve spent over a decade building software and helping teams make architecture decisions. My work spans AI applications, cloud and edge infrastructure, and enterprise delivery.</p>
-          <a class="outline-link" href="profile.html"><span data-copy="viewProfile">View profile</span> <span aria-hidden="true">↗</span></a>
+          <a class="outline-link" href="work.html"><span data-copy="viewAll">View all work</span> <span aria-hidden="true">↗</span></a>
         </div>
       </div>
     </section>

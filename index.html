@@ -6,7 +6,7 @@
   <meta name="description" content="Che-Ting Kuo’s engineering portfolio across applied AI, backend systems, and solutions architecture.">
   <title>Profile — Che-Ting Kuo</title>
   <link rel="icon" href="favicon.ico?v=profile-avatar-1" type="image/x-icon">
-  <link rel="stylesheet" href="css/style.css?v=portrait-touch-1">
+  <link rel="stylesheet" href="css/style.css?v=profile-panel-1">
   <script src="js/main.js?v=visible-motion-1" defer></script>
 </head>
 <body id="top" data-page-title="about">
@@ -48,44 +48,50 @@
           <figcaption class="portrait-cue">
             <span class="portrait-cue-arrow" aria-hidden="true">↑</span>
             <span>Touch</span>
+            <span class="portrait-cue-arrow" aria-hidden="true">↑</span>
           </figcaption>
         </figure>
-        <div>
+        <div class="profile-copy">
           <p class="identity-role" data-copy="profileRole">Senior Software Engineer &amp; Solutions Architect</p>
           <p class="profile-name">Che-Ting Kuo</p>
           <p class="about-intro" data-copy="bio">I’m Che-Ting Kuo, a Taiwan-based engineer with over a decade of hands-on software development and enterprise consulting. I build AI applications, backend platforms, and cloud architectures that connect business workflows with the systems and data behind them.</p>
           <p class="about-intro" data-copy="profileBioCurrent">At EdgeNext APAC, I help customers evaluate edge cloud and CDN options, plan LLM integrations, and move from a technical proposal through proof of concept to delivery. I also build the software behind these kinds of decisions, from multi-tenant services to event-processing systems.</p>
+          <div class="profile-social">
+            <span class="profile-social-title">Links</span>
+              <a class="social-icon" href="https://www.linkedin.com/in/che-ting-kuo-2689a040" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M5.2 8.4H2.1V22h3.1V8.4ZM3.65 2a1.8 1.8 0 1 0 0 3.6 1.8 1.8 0 0 0 0-3.6ZM9 8.4h3v1.9c.6-1.3 1.9-2.2 4-2.2 3.4 0 5 2.1 5 5.7V22h-3.2v-7.6c0-2-.7-3.1-2.4-3.1-1.9 0-3.2 1.3-3.2 3.5V22H9V8.4Z"/></svg></a>
+              <a class="social-icon" href="https://www.github.com/chetingkuo720418" aria-label="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.87c-2.78.6-3.37-1.18-3.37-1.18-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.35 1.09 2.92.83.09-.65.35-1.09.64-1.34-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.6 9.6 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85V21c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg></a>
+          </div>
+          <section class="profile-details" aria-labelledby="profile-focus">
+            <h2 id="profile-focus" class="profile-detail-title" data-copy="profileFocus">What I build</h2>
+            <div class="profile-rows">
+              <div class="profile-row">
+                <h3 data-copy="profileAI">Applied AI</h3>
+                <p data-copy="profileAIText">At VextApp, I built configurable LangChain workflows that connect models with enterprise data and tools. On ATP Token, I worked on integrations spanning text, embeddings, images, audio, and video. For the Beimen Coastal Observatory, I built a live interface that overlays bird identifications on video and rotates narration through three languages.</p>
+              </div>
+              <div class="profile-row">
+                <h3 data-copy="profileBackend">Backend and data systems</h3>
+                <p data-copy="profileBackendText">I work on application APIs, SaaS integrations, and streaming data. At mlytics, I built a Kafka and Spark system that processed more than 500,000 log entries per minute. At Vext, I implemented OAuth 2.0 authorization for SaaS connections and deployed multi-tenant services on Cloud Run and Cloud Functions.</p>
+              </div>
+              <div class="profile-row">
+                <h3 data-copy="profileCloud">Cloud and solutions architecture</h3>
+                <p data-copy="profileCloudText">My architecture work includes multi-cloud deployments, CDN evaluation, and customer-facing technical delivery. I designed a live-streaming architecture for Foxconn that supported 50,000 concurrent viewers in China. At EdgeNext, I guided an enterprise customer handling approximately 3 Gbps through a connectivity and protection evaluation that became a signed contract.</p>
+              </div>
+            </div>
+          </section>
+          <section class="profile-details" aria-labelledby="profile-background">
+            <h2 id="profile-background" class="profile-detail-title" data-copy="profileBackground">Technical background</h2>
+            <div class="profile-rows">
+              <div class="profile-row">
+                <h3 data-copy="profileTools">Tools and platforms</h3>
+                <p data-copy="profileToolsText">Python, FastAPI, Django, and Elixir for server-side work. LangChain and model APIs for AI workflows. Kafka and Spark for stream processing. AWS, Google Cloud, and Azure for cloud deployments.</p>
+              </div>
+              <div class="profile-row">
+                <h3 data-copy="profileEducation">Education and professional development</h3>
+                <p data-copy="profileEducationText">I hold a Master of Engineering in Computer Engineering from Arizona State University. My professional development includes ITIL 4 Foundation, Anthropic’s Claude Code in Action course, and Google’s Gemini Educator credential.</p>
+              </div>
+            </div>
+          </section>
           <a class="outline-link" href="work.html"><span data-copy="viewAll">View all work</span> <span aria-hidden="true">↗</span></a>
-        </div>
-      </div>
-    </section>
-    <section class="wrap profile-details" aria-labelledby="profile-focus">
-      <h2 id="profile-focus" class="section-title" data-copy="profileFocus">What I build</h2>
-      <div class="profile-rows">
-        <div class="profile-row">
-          <h3 data-copy="profileAI">Applied AI</h3>
-          <p data-copy="profileAIText">At VextApp, I built configurable LangChain workflows that connect models with enterprise data and tools. On ATP Token, I worked on integrations spanning text, embeddings, images, audio, and video. For the Beimen Coastal Observatory, I built a live interface that overlays bird identifications on video and rotates narration through three languages.</p>
-        </div>
-        <div class="profile-row">
-          <h3 data-copy="profileBackend">Backend and data systems</h3>
-          <p data-copy="profileBackendText">I work on application APIs, SaaS integrations, and streaming data. At mlytics, I built a Kafka and Spark system that processed more than 500,000 log entries per minute. At Vext, I implemented OAuth 2.0 authorization for SaaS connections and deployed multi-tenant services on Cloud Run and Cloud Functions.</p>
-        </div>
-        <div class="profile-row">
-          <h3 data-copy="profileCloud">Cloud and solutions architecture</h3>
-          <p data-copy="profileCloudText">My architecture work includes multi-cloud deployments, CDN evaluation, and customer-facing technical delivery. I designed a live-streaming architecture for Foxconn that supported 50,000 concurrent viewers in China. At EdgeNext, I guided an enterprise customer handling approximately 3 Gbps through a connectivity and protection evaluation that became a signed contract.</p>
-        </div>
-      </div>
-    </section>
-    <section class="wrap profile-details" aria-labelledby="profile-background">
-      <h2 id="profile-background" class="section-title" data-copy="profileBackground">Technical background</h2>
-      <div class="profile-rows">
-        <div class="profile-row">
-          <h3 data-copy="profileTools">Tools and platforms</h3>
-          <p data-copy="profileToolsText">Python, FastAPI, Django, and Elixir for server-side work. LangChain and model APIs for AI workflows. Kafka and Spark for stream processing. AWS, Google Cloud, and Azure for cloud deployments.</p>
-        </div>
-        <div class="profile-row">
-          <h3 data-copy="profileEducation">Education and professional development</h3>
-          <p data-copy="profileEducationText">I hold a Master of Engineering in Computer Engineering from Arizona State University. My professional development includes ITIL 4 Foundation, Anthropic’s Claude Code in Action course, and Google’s Gemini Educator credential.</p>
         </div>
       </div>
     </section>

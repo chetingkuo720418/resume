@@ -164,8 +164,17 @@ h1, h2, h3 { line-height: 1.1; }
     animation: var(--wind-animation, none);
   }
 }
-.portrait figcaption { margin-top: .55rem; text-align: center; font-size: .85rem; font-weight: 700; }
-.portrait figcaption span + span { margin-left: .55rem; }
+.portrait-cue { display: grid; justify-items: center; margin-top: .65rem; font-size: .9rem; font-weight: 800; line-height: 1.25; }
+.portrait-cue-arrow {
+  font-size: 1.5rem;
+  line-height: 1;
+  color: var(--accent);
+  animation: portrait-point 1.35s ease-in-out infinite;
+}
+@keyframes portrait-point {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-.3rem); }
+}
 .profile-name { font-size: clamp(1.6rem, 5vw, 4.1rem); font-weight: 900; line-height: 1.06; letter-spacing: -.065em; }
 .about-intro { margin-top: 1rem; max-width: 34rem; }
 .profile-details { padding-block: clamp(2.25rem, 5vw, 4.6rem); border-top: 1px solid var(--line); }

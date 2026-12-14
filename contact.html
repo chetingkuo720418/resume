@@ -6,8 +6,8 @@
   <meta name="description" content="Che-Ting Kuo’s engineering portfolio across applied AI, backend systems, and solutions architecture.">
   <title>Contact — Che-Ting Kuo</title>
   <link rel="icon" href="favicon.ico?v=profile-avatar-1" type="image/x-icon">
-  <link rel="stylesheet" href="css/style.css?v=shared-navigation-1">
-  <script src="js/main.js?v=shared-navigation-1" defer></script>
+  <link rel="stylesheet" href="css/style.css?v=contact-inquiry-1">
+  <script src="js/main.js?v=contact-inquiry-1" defer></script>
 </head>
 <body id="top" data-page-title="contact">
   <a class="skip" href="#main" data-copy="skip">Skip to content</a>
@@ -36,19 +36,79 @@
     </div>
   </header>
   <main id="main">
-    <section class="wrap section contact-page" id="contact">
-      <h1 class="section-title" data-copy="contact">Contact</h1>
-      <p data-copy="contactBody">Open to applied AI, backend engineering, and solutions architecture opportunities.</p>
-      <div class="contact-card">
-        <h2 data-copy="contactTitle">Let’s talk.</h2>
-        <p><a class="social-icon" href="mailto:cello0418@gmail.com" aria-label="Email">
+    <section class="wrap section contact-page" aria-labelledby="contact-heading">
+      <h1 class="profile-display" id="contact-heading">Contact</h1>
+      <p class="profile-subtitle" data-copy="contactSubtitle">Get in touch</p>
+      <div class="contact-intro">
+        <p data-copy="contactBody">Open to applied AI, backend engineering, and solutions architecture opportunities.</p>
+        <p data-copy="contactIntro">For project inquiries, recruiting, or technical collaboration, share a little about what you have in mind.</p>
+        <div class="contact-direct">
+          <span data-copy="contactDirect">Direct contact</span>
+          <a class="social-icon" href="mailto:cello0418@gmail.com" aria-label="Email">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
             <rect x="3" y="5" width="18" height="14" rx="2"/>
             <path d="m3 7 9 6 9-6"/>
           </svg>
-        </a></p>
-        <p><a class="social-icon" href="https://www.linkedin.com/in/che-ting-kuo-2689a040" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M5.2 8.4H2.1V22h3.1V8.4ZM3.65 2a1.8 1.8 0 1 0 0 3.6 1.8 1.8 0 0 0 0-3.6ZM9 8.4h3v1.9c.6-1.3 1.9-2.2 4-2.2 3.4 0 5 2.1 5 5.7V22h-3.2v-7.6c0-2-.7-3.1-2.4-3.1-1.9 0-3.2 1.3-3.2 3.5V22H9V8.4Z"/></svg></a></p>
+        </a>
+          <a class="social-icon" href="https://www.linkedin.com/in/che-ting-kuo-2689a040" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M5.2 8.4H2.1V22h3.1V8.4ZM3.65 2a1.8 1.8 0 1 0 0 3.6 1.8 1.8 0 0 0 0-3.6ZM9 8.4h3v1.9c.6-1.3 1.9-2.2 4-2.2 3.4 0 5 2.1 5 5.7V22h-3.2v-7.6c0-2-.7-3.1-2.4-3.1-1.9 0-3.2 1.3-3.2 3.5V22H9V8.4Z"/></svg></a>
+        </div>
       </div>
+      <section class="contact-card" aria-labelledby="contact-form-heading" hidden>
+        <ol class="contact-steps">
+          <li data-contact-step="write" aria-current="step" data-copy="contactWrite">Write</li>
+          <li data-contact-step="review" data-copy="contactReview">Review</li>
+          <li data-copy="contactSend">Send by email</li>
+        </ol>
+        <form id="contact-inquiry">
+          <h2 id="contact-form-heading" data-copy="contactFormHeading">Inquiry form</h2>
+          <p class="form-note" data-copy="contactRequired">Fields marked * are required.</p>
+          <div class="contact-row">
+            <label for="inquiry-topic"><span data-copy="inquiryTopic">Topic</span> *</label>
+            <select id="inquiry-topic" name="topic" required>
+              <option value="" data-copy="inquiryChoose">Select a topic</option>
+              <option value="project" data-copy="inquiryProject">Project or consulting</option>
+              <option value="career" data-copy="inquiryCareer">Career opportunity</option>
+              <option value="other" data-copy="inquiryOther">Other</option>
+            </select>
+          </div>
+          <div class="contact-row">
+            <label for="inquiry-name"><span data-copy="inquiryName">Name</span> *</label>
+            <input id="inquiry-name" name="name" autocomplete="name" maxlength="100" required>
+          </div>
+          <div class="contact-row">
+            <label for="inquiry-company" data-copy="inquiryCompany">Company</label>
+            <input id="inquiry-company" name="company" autocomplete="organization" maxlength="150">
+          </div>
+          <div class="contact-row">
+            <label for="inquiry-email"><span data-copy="inquiryEmail">Email</span> *</label>
+            <input id="inquiry-email" name="email" type="email" autocomplete="email" maxlength="160" required>
+          </div>
+          <div class="contact-row">
+            <label for="inquiry-message"><span data-copy="inquiryMessage">Message</span> *</label>
+            <textarea id="inquiry-message" name="message" rows="7" maxlength="1800" required></textarea>
+          </div>
+          <p class="contact-consent">
+            <label><input type="checkbox" name="privacy" required> <span data-copy="inquiryConsent">I have read the</span></label>
+            <a href="privacy-policy.html" target="_blank" rel="noopener" data-copy="privacyTitle">Privacy Policy</a>.
+          </p>
+          <button class="outline-link" type="submit"><span data-copy="inquiryReview">Review inquiry</span><span aria-hidden="true">→</span></button>
+        </form>
+        <section id="contact-review" aria-labelledby="contact-review-heading" hidden>
+          <h2 id="contact-review-heading" tabindex="-1" data-copy="inquiryReview">Review inquiry</h2>
+          <dl class="inquiry-preview">
+            <dt data-copy="inquiryTopic">Topic</dt><dd data-preview="topic"></dd>
+            <dt data-copy="inquiryName">Name</dt><dd data-preview="name"></dd>
+            <dt data-copy="inquiryCompany">Company</dt><dd data-preview="company"></dd>
+            <dt data-copy="inquiryEmail">Email</dt><dd data-preview="email"></dd>
+            <dt data-copy="inquiryMessage">Message</dt><dd data-preview="message"></dd>
+          </dl>
+          <p class="form-note" data-copy="inquiryDelivery">Open your email app with this draft, then send it from there.</p>
+          <div class="contact-actions">
+            <button class="outline-link contact-edit" type="button"><span aria-hidden="true">←</span><span data-copy="inquiryEdit">Edit</span></button>
+            <a class="outline-link contact-compose" href="mailto:cello0418@gmail.com"><span data-copy="inquiryCompose">Open email app</span><span aria-hidden="true">↗</span></a>
+          </div>
+        </section>
+      </section>
     </section>
   </main>
   <footer class="site-footer">

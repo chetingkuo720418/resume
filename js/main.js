@@ -1,5 +1,27 @@
 const translations = {
   ja: {
+    contactSubtitle: "お問い合わせ",
+    contactIntro: "プロジェクトのご相談、採用、技術協業については、下のフォームで概要をお知らせください。",
+    contactDirect: "直接連絡する",
+    contactWrite: "入力",
+    contactReview: "確認",
+    contactSend: "メールで送信",
+    contactFormHeading: "お問い合わせフォーム",
+    contactRequired: "* は必須項目です。",
+    inquiryTopic: "お問い合わせ項目",
+    inquiryChoose: "項目を選択",
+    inquiryProject: "プロジェクト・技術相談",
+    inquiryCareer: "採用・仕事のご相談",
+    inquiryOther: "その他",
+    inquiryName: "お名前",
+    inquiryCompany: "会社名",
+    inquiryEmail: "メールアドレス",
+    inquiryMessage: "お問い合わせ内容",
+    inquiryConsent: "次の方針を確認しました。",
+    inquiryReview: "お問い合わせ内容を確認",
+    inquiryDelivery: "メールアプリで下書きを開き、内容を確認して送信してください。",
+    inquiryEdit: "修正する",
+    inquiryCompose: "メールアプリを開く",
     privacyTitle: "プライバシーポリシー",
     privacyDate: "最終更新日：2026年12月14日",
     privacySection1: "サイトへのアクセス",
@@ -270,6 +292,58 @@ if (filters) {
   filters.hidden = false;
 }
 
+const inquiry = document.getElementById("contact-inquiry");
+if (inquiry) {
+  const card = inquiry.closest(".contact-card");
+  const review = document.getElementById("contact-review");
+  const compose = review.querySelector(".contact-compose");
+  const steps = [...card.querySelectorAll("[data-contact-step]")];
+  const topic = inquiry.elements.namedItem("topic");
+  const preview = [...review.querySelectorAll("[data-preview]")];
+  card.hidden = false;
+
+  function showReview(open) {
+    inquiry.hidden = open;
+    review.hidden = !open;
+    for (const step of steps) {
+      if (step.dataset.contactStep === (open ? "review" : "write")) {
+        step.setAttribute("aria-current", "step");
+      } else {
+        step.removeAttribute("aria-current");
+      }
+    }
+  }
+
+  inquiry.addEventListener("submit", (event) => {
+    event.preventDefault();
+    const values = new FormData(inquiry);
+    for (const item of preview) {
+      const key = item.dataset.preview;
+      item.textContent = key === "topic" ? topic.selectedOptions[0].textContent : values.get(key);
+    }
+    showReview(true);
+    review.querySelector("h2").focus();
+  });
+
+  review.querySelector(".contact-edit").addEventListener("click", () => {
+    showReview(false);
+    topic.focus();
+  });
+
+  compose.addEventListener("click", () => {
+    const values = new FormData(inquiry);
+    const subject = "Portfolio inquiry: " + topic.selectedOptions[0].textContent;
+    const body = [
+      "Name: " + values.get("name"),
+      "Company: " + values.get("company"),
+      "Email: " + values.get("email"),
+      "",
+      values.get("message"),
+    ].join("\r\n");
+    compose.href = "mailto:cello0418@gmail.com?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
+  });
+}
+
 const defaultTitle = document.title;
 const pageTitle = document.body.dataset.pageTitle;
 const localPageLinks = document.querySelectorAll('a[href$=".html"], a[href*=".html#"]');
@@ -297,6 +371,10 @@ function setLanguage(language) {
     button.setAttribute("aria-pressed", String(button.dataset.lang === language));
   }
 
+  if (inquiry) {
+    const previewTopic = document.querySelector('[data-preview="topic"]');
+    previewTopic.textContent = inquiry.elements.namedItem("topic").selectedOptions[0].textContent;
+  }
   setMenu(menu.getAttribute("aria-expanded") === "true");
 
   for (const link of localPageLinks) {

@@ -1,5 +1,6 @@
 const translations = {
   ja: {
+    pauseCoverMotion: "作品画像の動きを一時停止",
     profileRole: "シニアソフトウェアエンジニア／ソリューションアーキテクト",
     bio: "台湾を拠点とするエンジニア、Che-Ting Kuo です。10年以上にわたり、ソフトウェア開発と企業向け技術コンサルティングに携わってきました。業務の流れを、その背後にあるシステムやデータにつなぐ AI アプリケーション、バックエンド基盤、クラウドアーキテクチャを手がけています。",
     profileBioCurrent: "EdgeNext APAC では、エッジクラウドや CDN の選定、LLM 統合の計画、技術提案から概念実証、導入までを支援しています。こうした構成を支えるマルチテナントサービスやイベント処理など、ソフトウェアの実装にも携わります。",
@@ -233,6 +234,16 @@ for (const portrait of document.querySelectorAll(".portrait-frame")) {
   portrait.addEventListener("click", () => {
     const active = portrait.getAttribute("aria-pressed") === "true";
     portrait.setAttribute("aria-pressed", String(!active));
+  });
+}
+
+const coverMotion = document.querySelector(".cover-motion");
+if (coverMotion) {
+  coverMotion.hidden = false;
+  coverMotion.addEventListener("click", () => {
+    const paused = coverMotion.getAttribute("aria-pressed") !== "true";
+    coverMotion.setAttribute("aria-pressed", String(paused));
+    document.body.classList.toggle("covers-paused", paused);
   });
 }
 

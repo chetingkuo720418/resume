@@ -119,7 +119,9 @@ h1, h2, h3 { line-height: 1.1; }
   inset: 0;
   border: 3px solid var(--ink);
   border-top-color: var(--accent);
+  border-right-color: var(--accent);
   border-radius: 50%;
+  animation: var(--portrait-spinning, none);
   pointer-events: none;
 }
 .portrait-art { position: absolute; inset: .4rem; overflow: hidden; border-radius: 50%; pointer-events: none; }
@@ -147,7 +149,6 @@ h1, h2, h3 { line-height: 1.1; }
   100% { opacity: 0; transform: translateX(140%); }
 }
 @media (prefers-reduced-motion: no-preference) {
-  .portrait-frame::before { animation: var(--portrait-spinning, none); }
   .portrait-gust { transition: opacity .16s ease; }
   .portrait-art::after {
     content: "";
@@ -300,13 +301,25 @@ h1, h2, h3 { line-height: 1.1; }
 .showcase-controls button:is(:hover, :focus-visible, :active)::after { transform: scaleX(1); }
 .showcase-controls button:active::after { transform: scaleX(.72); }
 @keyframes cover-drift {
-  0%, 100% { transform: scale(1.04) translate(-1%, .25%); }
-  50% { transform: scale(1.11) translate(1%, -.65%); }
+  0%, 100% { transform: scale(1.04); }
+  28% { transform: scale(1.16) translate(3%, -2%) rotate(2deg); }
+  66% { transform: scale(1.12) translate(-2%, 2%) rotate(-1.5deg); }
 }
-@media (prefers-reduced-motion: no-preference) {
-  .slide img, .case-cover { animation: cover-drift 7s ease-in-out infinite; }
-  .slide:nth-child(even) img, .case:nth-child(even) .case-cover { animation-delay: -3.5s; }
+.slide img, .case-cover { animation: cover-drift 4.2s ease-in-out infinite; }
+.slide:nth-child(even) img, .case:nth-child(even) .case-cover { animation-delay: -2.1s; }
+.covers-paused :is(.slide img, .case-cover) { animation-play-state: paused; }
+.cover-motion {
+  display: block;
+  margin: .15rem auto 0;
+  border: 0;
+  padding: .3rem .55rem;
+  font-size: .78rem;
+  font-weight: 700;
+  background: transparent;
+  color: var(--muted);
+  cursor: pointer;
 }
+.cover-motion:hover { text-decoration: underline; }
 
 @media (max-width: 48rem) {
   .menu-toggle:not([hidden]) {

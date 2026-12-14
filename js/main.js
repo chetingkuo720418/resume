@@ -135,25 +135,18 @@ const labelElements = [...document.querySelectorAll("[data-label]")];
 const languageButtons = [...document.querySelectorAll("[data-lang]")];
 const defaultCopy = new Map(copyElements.map((element) => [element, element.textContent]));
 const defaultLabels = new Map(labelElements.map((element) => [element, element.getAttribute("aria-label")]));
-let firstVisit = true;
-try {
-  firstVisit = sessionStorage.getItem("portfolio-opened") !== "yes";
-  sessionStorage.setItem("portfolio-opened", "yes");
-} catch {
-  // A blocked storage API still allows the opening animation.
-}
-
-if (firstVisit && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
-  const loader = document.createElement("div");
-  loader.className = "opening-loader";
-  loader.setAttribute("aria-hidden", "true");
-  const mark = document.createElement("span");
-  mark.textContent = "CHE-TING KUO";
-  loader.append(mark);
-  document.body.prepend(loader);
-  loader.addEventListener("animationend", (event) => {
-    if (event.target === loader) loader.remove();
-  });
+const opening = document.querySelector(".opening-loader");
+if (opening) {
+  const earliestExit = performance.now() + 1050;
+  const dismiss = () => {
+    const remaining = Math.max(0, earliestExit - performance.now());
+    setTimeout(() => opening.classList.add("opening-ready"), remaining);
+  };
+  if (document.readyState === "complete") {
+    dismiss();
+  } else {
+    window.addEventListener("load", dismiss, { once: true });
+  }
 }
 
 const menu = document.querySelector(".menu-toggle");

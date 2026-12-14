@@ -99,3 +99,33 @@ Website asset: `src/profile-footer.jpg`
 ```text
 Wide horizontal 3:1 website footer illustration for an engineer portfolio, warm off-white background and a very wide composition with generous padding. A playful desktop electronics workbench: a small charcoal black cat with round black glasses at a laptop, orange coiled cable, blue and green abstract cloud blocks, paper log tickets and two simple yellow stars. Loose, flat contemporary Japanese editorial illustration, confidently drawn dark outlines, warm yellow, cobalt, tomato orange, mint green, simple geometric shapes and airy white margins. Compose objects together around the horizontal center and keep outer sides mostly empty, make visual elements distinct. No typography, no letters, no numbers, no logos, no watermarks, no border.
 ```
+
+## portrait-headphones
+
+Website asset: `src/portrait-headphones.jpg`
+
+Image reference: `src/profile-illustration.png`
+
+```text
+Edit the provided portrait into a different playful costume frame: the same man wears navy over-ear headphones and grins with his eyebrows raised. Preserve the same adult East Asian character, charcoal hair, warm skin, thick rounded ink outline, flat vector-like color, and navy shirt. Match the original face placement, head size and white background so a quick swap reads as a frame in a portrait animation. Center within generous white corners for a circular crop. No border, typography, logo, texture or watermark.
+```
+
+## portrait-tinkerer
+
+Website asset: `src/portrait-tinkerer.jpg`
+
+Image reference: `src/profile-illustration.png`
+
+```text
+Edit the provided portrait into a different playful costume frame: the same man wears a simple cobalt beanie, one eyebrow raised and a confident crooked smile. Preserve the same adult East Asian character, charcoal hair, warm skin, thick rounded ink outline, flat vector-like color, and navy shirt. Match the original face placement, head size and white background so a quick swap reads as a frame in a portrait animation. Center within generous white corners for a circular crop. No border, typography, logo, texture or watermark.
+```
+
+## portrait-goggles
+
+Website asset: `src/portrait-goggles.jpg`
+
+Image reference: `src/profile-illustration.png`
+
+```text
+Edit the provided portrait into a different playful costume frame: the same man wears orange round engineering safety goggles over his usual black frames, looks delighted, and has one small yellow spark beside his head. Preserve the same adult East Asian character, charcoal hair, warm skin, thick rounded ink outline, flat vector-like color, and navy shirt. Match the original face placement, head size and white background so a quick swap reads as a frame in a portrait animation. Center within generous white corners for a circular crop. No border, typography, logo, texture or watermark.
+```

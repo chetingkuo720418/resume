@@ -91,3 +91,11 @@ Image reference: `src/profile-illustration.png`
 ```text
 Edit the provided square illustrated avatar into the wind-blown reaction frame of the same character. Keep identical thick charcoal linework, flat colors, warm skin tone, dark navy crew-neck shirt, East Asian adult man, black rectangular frames, and pure white background. Draw a comical strong gust of wind from LEFT to RIGHT: short black hair visibly swept almost horizontally toward the right in four long chunky spikes, eyeglasses tilted slightly, eyes squeezed into tight funny squints, cheek puffed and slightly stretched toward the right, small puckered wow mouth. Add several sweeping light-blue wind streaks at left and right sides, without covering the eyes. Close-up wide-angle portrait: cheeks, specs, and nose slightly larger, face centered in the middle, retain enough white near corners for cropping to a circle. No border, no text, no logos, no watermark. Match the supplied character so a two-frame swap reads as animation.
 ```
+
+## Profile footer
+
+Website asset: `src/profile-footer.jpg`
+
+```text
+Wide horizontal 3:1 website footer illustration for an engineer portfolio, warm off-white background and a very wide composition with generous padding. A playful desktop electronics workbench: a small charcoal black cat with round black glasses at a laptop, orange coiled cable, blue and green abstract cloud blocks, paper log tickets and two simple yellow stars. Loose, flat contemporary Japanese editorial illustration, confidently drawn dark outlines, warm yellow, cobalt, tomato orange, mint green, simple geometric shapes and airy white margins. Compose objects together around the horizontal center and keep outer sides mostly empty, make visual elements distinct. No typography, no letters, no numbers, no logos, no watermarks, no border.
+```

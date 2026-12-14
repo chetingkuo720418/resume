@@ -6,8 +6,8 @@
   <meta name="description" content="Che-Ting Kuo’s engineering portfolio across applied AI, backend systems, and solutions architecture.">
   <title>Profile — Che-Ting Kuo</title>
   <link rel="icon" href="favicon.ico?v=profile-avatar-1" type="image/x-icon">
-  <link rel="stylesheet" href="css/style.css?v=profile-panel-1">
-  <script src="js/main.js?v=visible-motion-1" defer></script>
+  <link rel="stylesheet" href="css/style.css?v=profile-showcase-1">
+  <script src="js/main.js?v=profile-showcase-1" defer></script>
 </head>
 <body id="top" data-page-title="about">
   <a class="skip" href="#main" data-copy="skip">Skip to content</a>
@@ -36,7 +36,8 @@
   </header>
   <main id="main">
     <section id="about" class="wrap section profile-section" aria-labelledby="about-title">
-      <h1 class="section-title" id="about-title" data-copy="about">Profile</h1>
+      <h1 class="profile-display" id="about-title">Profile</h1>
+      <p class="profile-subtitle" data-copy="profileSubtitle">About me</p>
       <div class="profile-card">
         <figure class="portrait">
           <button class="portrait-frame" type="button" aria-label="Portrait wind effect" data-label="portraitGust" aria-pressed="false">
@@ -91,16 +92,49 @@
               </div>
             </div>
           </section>
-          <a class="outline-link" href="work.html"><span data-copy="viewAll">View all work</span> <span aria-hidden="true">↗</span></a>
         </div>
       </div>
     </section>
+    <section class="wrap profile-work" aria-labelledby="profile-work-title">
+      <h2 id="profile-work-title" class="profile-display profile-work-title" data-copy="work">Work</h2>
+      <div class="work-grid">
+      <article class="case" data-category="atp">
+        <a class="cover-link" href="atp.html" aria-labelledby="profile-atp-title"><img class="case-cover" src="src/atp-cover.jpg" alt="" width="640" height="640" loading="lazy"><span class="cover-overlay" aria-hidden="true"><span data-copy="atpTitle">ATP · Multimodal AI integration</span><span class="overlay-arrow">↗</span></span></a>
+        <p data-copy="ai" class="eyebrow">Applied AI</p>
+        <h3 id="profile-atp-title"><a href="atp.html"><span data-copy="atpTitle">ATP · Multimodal AI integration</span></a></h3>
+      </article>
+      <article class="case" data-category="mlytics">
+        <a class="cover-link" href="mlytics.html" aria-labelledby="profile-mlytics-title"><img class="case-cover" src="src/pipeline-cover.jpg" alt="" width="640" height="640" loading="lazy"><span class="cover-overlay" aria-hidden="true"><span data-copy="pipelineTitle">mlytics · Real-time data pipeline</span><span class="overlay-arrow">↗</span></span></a>
+        <p data-copy="data" class="eyebrow">Backend & data infrastructure</p>
+        <h3 id="profile-mlytics-title"><a href="mlytics.html"><span data-copy="pipelineTitle">mlytics · Real-time data pipeline</span></a></h3>
+      </article>
+      <article class="case" data-category="atp">
+        <a class="cover-link" href="delta-wiki.html" aria-labelledby="profile-delta-wiki-title"><img class="case-cover" src="src/delta-wiki-cover.jpg" alt="" width="640" height="640" loading="lazy"><span class="cover-overlay" aria-hidden="true"><span data-copy="deltaTitle">Delta · LLM Wiki</span><span class="overlay-arrow">↗</span></span></a>
+        <p data-copy="ai" class="eyebrow">Applied AI</p>
+        <h3 id="profile-delta-wiki-title"><a href="delta-wiki.html"><span data-copy="deltaTitle">Delta · LLM Wiki</span></a></h3>
+      </article>
+      <article class="case" data-category="solutions">
+        <a class="cover-link" href="edgenext.html" aria-labelledby="profile-edgenext-title"><img class="case-cover" src="src/edgenext-cover.jpg" alt="" width="640" height="640" loading="lazy"><span class="cover-overlay" aria-hidden="true"><span data-copy="edgeNextTitle">EdgeNext APAC · Edge cloud consulting</span><span class="overlay-arrow">↗</span></span></a>
+        <p data-copy="solutionsArchitecture" class="eyebrow">Solutions architecture</p>
+        <h3 id="profile-edgenext-title"><a href="edgenext.html"><span data-copy="edgeNextTitle">EdgeNext APAC · Edge cloud consulting</span></a></h3>
+      </article>
+      </div>
+      <a class="profile-inline-link" href="work.html"><span data-copy="viewAll">View all work</span><span aria-hidden="true">→</span></a>
+    </section>
   </main>
-  <footer class="site-footer">
+  <footer class="site-footer profile-footer">
     <div class="wrap footer-intro">
-      <h2 class="section-title" data-copy="contact">Contact</h2>
+      <h2 class="profile-display profile-work-title" data-copy="contact">Contact</h2>
       <p data-copy="contactBody">Open to applied AI, backend engineering, and solutions architecture opportunities.</p>
-      <a class="outline-link" href="contact.html"><span data-copy="getInTouch">Get in touch</span> <span aria-hidden="true">↗</span></a>
+      <a class="profile-contact" href="contact.html" aria-labelledby="profile-contact-label">
+        <span class="profile-contact-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M22 2 9.5 14.5M22 2l-8 20-4.5-7.5L2 10l20-8Z"/></svg>
+        </span>
+        <span class="visually-hidden" id="profile-contact-label" data-copy="getInTouch">Get in touch</span>
+      </a>
+    </div>
+    <div class="profile-footer-art">
+      <img src="src/profile-footer.jpg" alt="" width="1200" height="400" loading="lazy">
     </div>
     <div class="wrap footer-bar">
       <a class="wordmark" href="index.html">CHE-TING KUO<span>.</span></a>

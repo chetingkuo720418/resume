@@ -168,7 +168,14 @@ h1, h2, h3 { line-height: 1.1; }
     animation: var(--wind-animation, none);
   }
 }
-.portrait-cue { display: flex; justify-content: center; align-items: baseline; gap: .35rem; margin-top: .65rem; font-size: .9rem; font-weight: 800; line-height: 1.25; }
+.portrait-cue { display: flex; justify-content: center; align-items: baseline; gap: .35rem; margin-top: .65rem; font-size: .9rem; font-weight: 800; line-height: 1.25; transition: opacity .16s ease; }
+.portrait-frame:is([aria-pressed="true"], :focus-visible) + .portrait-cue { opacity: 0; }
+@media (hover: hover) {
+  .portrait-frame:hover + .portrait-cue { opacity: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .portrait-cue { transition: none; }
+}
 .portrait-cue-arrow {
   font-size: 1.15rem;
   line-height: 1;
